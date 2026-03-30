@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Architecture of Reality: Quantum Potential to Material Outcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 45vh;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 50vh;
+                max-height: 500px;
+            }
+        }
+        body {
+            background-color: #0B132B;
+            color: #E0E0E0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        .glass-card {
+            background: rgba(28, 37, 65, 0.7);
+            border: 1px solid rgba(0, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen">
+    <!-- Color Palette: "Neon Quantum" - Background: #0B132B, Accents: #00FFFF (Cyan), #FF00FF (Magenta), #FFD700 (Gold), #1C2541 (Card Bg) -->
+    <!-- Narrative Plan: Section 1 introduces the ontological dualism via a 3D Plotly WebGL scatter. Section 2 redefines the Aristotelian causes via an HTML grid and Chart.js bar chart. Section 3 contrasts spontaneous vs conscious collapse via a Chart.js Line chart. Section 4 presents Theistic Compatibilism via a Chart.js Doughnut chart. -->
+    <!-- Visualization Choices: 
+         DP1 (Dualism) -> Goal: Relationships -> Plotly 3D Scatter (WebGL/Canvas) -> Justification: Demonstrates the transition from multi-dimensional potentiality to a localized singular outcome. NO SVG.
+         DP2 (Causality) -> Goal: Compare -> Chart.js Bar Chart -> Justification: Quantifies the locus of operation for the four causes across measurable/unmeasurable dimensions. NO SVG.
+         DP3 (Decoherence) -> Goal: Change -> Chart.js Line Chart -> Justification: Illustrates the temporal trajectory of probability amplitude under spontaneous vs intentional observation. NO SVG.
+         DP4 (Compatibilism) -> Goal: Composition -> Chart.js Doughnut -> Justification: Visualizes the deterministic distribution ratio (80/20) between Human Volition and Absolute Will. NO SVG. -->
+    <!-- Explicitly confirm that NEITHER Mermaid JS NOR SVG were used anywhere in the output within the HTML comments. -->
+
+    <header class="py-12 px-6 border-b border-[#00FFFF] shadow-[0_0_15px_rgba(0,255,255,0.3)] bg-gradient-to-b from-[#050A1F] to-[#0B132B] sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#00FFFF] uppercase tracking-widest mb-4">The Architecture of Reality</h1>
+            <p class="text-xl text-[#FFD700] uppercase tracking-widest font-light">A Treatise on the Decoherence of Quantum Potential</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 space-y-24">
+        
+        <section id="ontological-dualism" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold text-[#FF00FF] uppercase border-l-4 border-[#00FFFF] pl-4">I. Ontological Dualism</h2>
+                <p class="text-lg leading-relaxed text-justify">
+                    Understanding the phenomenon of reality creation within the analyzed model is conditioned upon the acceptance of an ontological dualism. The spatial continuum is subject to a division into two fundamental, incessantly permeating planes exhibiting distinct physical and informational characteristics. The Unmeasurable Level constitutes a space of a wave-like, non-local nature, functioning as the environment for the existence of primary causes and infinite potentialities. Conversely, the Measurable Level manifests as a deterministic three-dimensional space, subject to physicalism, locality, and entropic progression.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-sm mt-6">
+                    <div class="glass-card p-4 rounded-lg border-l-2 border-[#00FFFF]">
+                        <h3 class="text-[#00FFFF] font-bold uppercase mb-2">Unmeasurable Level</h3>
+                        <ul class="list-disc list-inside text-gray-300">
+                            <li>Wave-like & Non-local</li>
+                            <li>Infinite Potentiality</li>
+                            <li>Domain of Primary Causes</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card p-4 rounded-lg border-l-2 border-[#FF00FF]">
+                        <h3 class="text-[#FF00FF] font-bold uppercase mb-2">Measurable Level</h3>
+                        <ul class="list-disc list-inside text-gray-300">
+                            <li>Three-dimensional (3D)</li>
+                            <li>Factual & Localized</li>
+                            <li>Domain of Final Effects</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-xl shadow-2xl">
+                <div id="dualismPlot" class="chart-container w-full h-full"></div>
+            </div>
+        </section>
+
+        <section id="causality-revision" class="space-y-12">
+            <div class="text-center max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-[#FF00FF] uppercase mb-6 inline-block border-b-2 border-[#00FFFF] pb-2">II. Revision of Aristotelian Causality</h2>
+                <p class="text-lg leading-relaxed text-justify">
+                    A thorough redefinition of the classical Aristotelian schema has been undertaken, implementing it into the structures of Quantum Field Theory. The physical dimension is reduced to the role of a substrate, while the actual causative mechanisms are located in the unmeasurable space. This paradigm shifts the evidentiary weight from materialism toward objective idealism, distributing the causal vectors across varying degrees of measurability.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <div class="lg:col-span-5 grid grid-rows-4 gap-4">
+                    <div class="glass-card p-4 rounded bg-gradient-to-r from-transparent to-[rgba(0,255,255,0.1)] flex items-center justify-between border-r-4 border-[#00FFFF]">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase tracking-widest">Efficient Cause</span>
+                            <span class="block text-xl font-bold text-white">Free Will & Forces</span>
+                        </div>
+                        <span class="text-2xl">⚡</span>
+                    </div>
+                    <div class="glass-card p-4 rounded bg-gradient-to-r from-transparent to-[rgba(0,255,255,0.1)] flex items-center justify-between border-r-4 border-[#00FFFF]">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase tracking-widest">Final Cause</span>
+                            <span class="block text-xl font-bold text-white">Consciousness & Bosons</span>
+                        </div>
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <div class="glass-card p-4 rounded bg-gradient-to-r from-transparent to-[rgba(255,0,255,0.1)] flex items-center justify-between border-r-4 border-[#FF00FF]">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase tracking-widest">Formal Cause</span>
+                            <span class="block text-xl font-bold text-white">Math Symmetries</span>
+                        </div>
+                        <span class="text-2xl">📐</span>
+                    </div>
+                    <div class="glass-card p-4 rounded bg-gradient-to-r from-transparent to-[rgba(255,215,0,0.1)] flex items-center justify-between border-r-4 border-[#FFD700]">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase tracking-widest">Material Cause</span>
+                            <span class="block text-xl font-bold text-white">Matter & Fermions</span>
+                        </div>
+                        <span class="text-2xl">⚛️</span>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 glass-card p-6 rounded-xl flex flex-col justify-center">
+                    <div class="chart-container">
+                        <canvas id="causalityChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mechanics-decoherence" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center flex-col-reverse lg:flex-row-reverse">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold text-[#FF00FF] uppercase border-r-4 border-[#00FFFF] pr-4 text-right">III. Mechanics of Decoherence</h2>
+                <p class="text-lg leading-relaxed text-justify">
+                    A fundamental element necessary for understanding the process of manifestation is the differentiation of two distinct modalities regarding the collapse of the system's wave function. Phenomenological decoherence (spontaneous collapse) is initiated when the subject's intentional variable remains inactive, resulting in forced environmental reduction. Conversely, intentional determinism (conscious collapse) utilizes Mental Quantum Tools, creating an informational channel that enforces a purposeful reduction of the multidimensional probability space to a strictly defined localized point.
+                </p>
+                <div class="flex space-x-4 mt-8">
+                    <div class="flex-1 bg-[rgba(0,255,255,0.1)] border border-[#00FFFF] p-4 text-center rounded">
+                        <span class="block text-[#00FFFF] font-bold text-2xl mb-1">Stochastic</span>
+                        <span class="text-xs uppercase text-gray-300">Spontaneous State</span>
+                    </div>
+                    <div class="flex-1 bg-[rgba(255,0,255,0.1)] border border-[#FF00FF] p-4 text-center rounded">
+                        <span class="block text-[#FF00FF] font-bold text-2xl mb-1">Deterministic</span>
+                        <span class="text-xs uppercase text-gray-300">Conscious State</span>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-xl shadow-2xl">
+                <div class="chart-container">
+                    <canvas id="decoherenceChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="theistic-compatibilism" class="space-y-12">
+            <div class="text-center max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-[#FF00FF] uppercase mb-6 inline-block border-b-2 border-[#00FFFF] pb-2">IV. The Ontological Equation</h2>
+                <p class="text-lg leading-relaxed text-justify">
+                    The postulated framework does not attribute omnipotent characteristics to the human individual. The mechanics of creation are modeled via a modified Schrödinger equation dictating a hierarchy of operational influences. The human volitional factor is classified as a necessary but insufficient cause to guarantee absolute certainty in high-entropy systems. The maximum efficacy of intentional modeling is bounded, whereas the decisive influence is firmly attributed to the Absolute Will operator, functioning as the ultimate deterministic sanctioning instance.
+                </p>
+                <div class="mt-8 bg-[#050A1F] border border-[#FFD700] p-6 rounded-lg inline-block shadow-[0_0_20px_rgba(255,215,0,0.2)]">
+                    <code class="text-2xl md:text-3xl text-[#00FFFF] font-mono block">i ℏ (d/dt) |ψ⟩ = <span class="text-[#FFD700]">H<sub>wa</sub></span> ( <span class="text-[#FF00FF]">H<sub>ww</sub></span> ( H |ψ⟩ ) )</code>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mt-12">
+                <div class="glass-card p-6 rounded-xl shadow-2xl">
+                    <div class="chart-container">
+                        <canvas id="compatibilismChart"></canvas>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="glass-card p-6 rounded border-l-8 border-[#FF00FF]">
+                        <h3 class="text-2xl font-bold text-white mb-2 uppercase">Human Volitional Factor (H<sub>ww</sub>)</h3>
+                        <p class="text-gray-300">Provides the necessary directional vector through intentional observation and Mental Quantum Tools. Its probabilistic efficacy in enforcing deterministic macroscopic outcomes reaches a maximum theoretical threshold of approximately eighty percent.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded border-l-8 border-[#FFD700]">
+                        <h3 class="text-2xl font-bold text-white mb-2 uppercase">Absolute Will Operator (H<sub>wa</sub>)</h3>
+                        <p class="text-gray-300">Constitutes the ultimate, fully deterministic force. It acts as the final sanctioning mechanism, contributing the requisite margin to achieve absolute systemic coherence, ensuring the resultant collapse aligns with the fundamental universal architecture.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-8 border-t border-[rgba(0,255,255,0.3)] bg-[#050A1F] text-center mt-12">
+        <p class="text-gray-500 uppercase tracking-widest text-sm">Treatise generated in accordance with extreme formal parameters.</p>
+    </footer>
+
+    <script>
+        const wrapLabelLogic = (label) => {
+            const limit = 16;
+            if (label.length <= limit) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > limit) {
+                    if (currentLine.trim() !== '') lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            if (currentLine.trim() !== '') lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const universalTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        const renderPlotlyDualism = () => {
+            const nCloud = 200;
+            const xCloud = Array.from({length: nCloud}, () => (Math.random() - 0.5) * 10);
+            const yCloud = Array.from({length: nCloud}, () => (Math.random() - 0.5) * 10);
+            const zCloud = Array.from({length: nCloud}, () => (Math.random() - 0.5) * 10);
+
+            const traceCloud = {
+                x: xCloud, y: yCloud, z: zCloud,
+                mode: 'markers',
+                type: 'scatter3d',
+                name: 'Unmeasurable Potential',
+                marker: { size: 3, color: '#00FFFF', opacity: 0.4 }
+            };
+
+            const traceSingularity = {
+                x: [0], y: [0], z: [0],
+                mode: 'markers',
+                type: 'scatter3d',
+                name: 'Measurable Collapse',
+                marker: { size: 15, color: '#FF00FF', opacity: 1, symbol: 'diamond' }
+            };
+
+            const layout = {
+                paper_bgcolor: 'rgba(0,0,0,0)',
+                plot_bgcolor: 'rgba(0,0,0,0)',
+                margin: { l: 0, r: 0, b: 0, t: 0 },
+                scene: {
+                    xaxis: { showgrid: false, zeroline: false, showticklabels: false, title: '' },
+                    yaxis: { showgrid: false, zeroline: false, showticklabels: false, title: '' },
+                    zaxis: { showgrid: false, zeroline: false, showticklabels: false, title: '' },
+                    bgcolor: 'rgba(0,0,0,0)'
+                },
+                legend: { font: { color: '#E0E0E0' }, x: 0, y: 1 },
+                font: { family: 'Segoe UI' }
+            };
+
+            const config = { displayModeBar: false, responsive: true };
+            Plotly.newPlot('dualismPlot', [traceCloud, traceSingularity], layout, config);
+        };
+
+        const renderCausalityChart = () => {
+            const ctx = document.getElementById('causalityChart').getContext('2d');
+            const labels = ['Efficient Cause', 'Final Cause', 'Formal Cause', 'Material Cause'].map(wrapLabelLogic);
+            
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: wrapLabelLogic('Unmeasurable Integration'),
+                            data: [90, 95, 80, 5],
+                            backgroundColor: 'rgba(0, 255, 255, 0.7)',
+                            borderColor: '#00FFFF',
+                            borderWidth: 1
+                        },
+                        {
+                            label: wrapLabelLogic('Measurable Integration'),
+                            data: [10, 5, 20, 95],
+                            backgroundColor: 'rgba(255, 0, 255, 0.7)',
+                            borderColor: '#FF00FF',
+                            borderWidth: 1
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true, ticks: { color: '#E0E0E0' }, grid: { color: 'rgba(255,255,255,0.1)' } },
+                        y: { stacked: true, ticks: { color: '#E0E0E0' }, grid: { color: 'rgba(255,255,255,0.1)' } }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#E0E0E0' } },
+                        tooltip: universalTooltipConfig
+                    }
+                }
+            });
+        };
+
+        const renderDecoherenceChart = () => {
+            const ctx = document.getElementById('decoherenceChart').getContext('2d');
+            
+            const timePoints = Array.from({length: 20}, (_, i) => i);
+            const spontaneousData = timePoints.map(t => Math.max(0, 100 - (t * 5) + (Math.random() * 20 - 10)));
+            const consciousData = timePoints.map(t => {
+                if (t < 5) return 20;
+                if (t >= 5 && t < 8) return 20 + (t - 4) * 25;
+                if (t === 8) return 100;
+                return 0; 
+            });
+
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: timePoints.map(t => `t+${t}`),
+                    datasets: [
+                        {
+                            label: wrapLabelLogic('Spontaneous Decoherence Profile'),
+                            data: spontaneousData,
+                            borderColor: '#00FFFF',
+                            backgroundColor: 'rgba(0, 255, 255, 0.1)',
+                            fill: true,
+                            tension: 0.4,
+                            pointRadius: 2
+                        },
+                        {
+                            label: wrapLabelLogic('Conscious Deterministic Profile'),
+                            data: consciousData,
+                            borderColor: '#FF00FF',
+                            backgroundColor: 'rgba(255, 0, 255, 0.1)',
+                            fill: true,
+                            tension: 0.1,
+                            stepped: 'after',
+                            pointRadius: 4,
+                            pointBackgroundColor: '#FFD700'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { ticks: { color: '#E0E0E0' }, grid: { color: 'rgba(255,255,255,0.1)' }, title: { display: true, text: 'Temporal Progression', color: '#E0E0E0' } },
+                        y: { ticks: { color: '#E0E0E0' }, grid: { color: 'rgba(255,255,255,0.1)' }, title: { display: true, text: 'Probability Amplitude', color: '#E0E0E0' } }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#E0E0E0' } },
+                        tooltip: universalTooltipConfig
+                    }
+                }
+            });
+        };
+
+        const renderCompatibilismChart = () => {
+            const ctx = document.getElementById('compatibilismChart').getContext('2d');
+            const labels = ['Human Volitional Operator', 'Absolute Will Sanctioning'].map(wrapLabelLogic);
+
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: [80, 20],
+                        backgroundColor: [
+                            'rgba(255, 0, 255, 0.8)',
+                            'rgba(255, 215, 0, 0.8)'
+                        ],
+                        borderColor: '#0B132B',
+                        borderWidth: 4,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: { position: 'bottom', labels: { color: '#E0E0E0', padding: 20 } },
+                        tooltip: universalTooltipConfig
+                    }
+                }
+            });
+        };
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderPlotlyDualism();
+            renderCausalityChart();
+            renderDecoherenceChart();
+            renderCompatibilismChart();
+        });
+    </script>
+</body>
+</html>
